@@ -12,7 +12,7 @@
 
 # POCKET CORSA Quick Start Guide
 
-This is a basic user guide for running Assetto Corsa MODs natively on Android mobile devices with **POCKET CORSA**.
+This is a user guide for running Assetto Corsa MODs natively on Android mobile devices with **POCKET CORSA**.
 
 > **⚠️ Notice (Zero Bundled MOD Content)**  
 > This application does not include any car or track data. Please supply and place your legally acquired Assetto Corsa MODs on your device storage before playing.
@@ -41,7 +41,7 @@ Since Assetto Corsa MODs are high-fidelity assets originally created for PC, a c
 > **⚠️ Important Notice on Performance & Device Environment**  
 > - Because PC-grade MODs are not optimized for mobile hardware, **even on devices with 1M+ Antutu scores, high-poly cars or large complex tracks may cause significant performance drops**.  
 > - Depending on your individual device environment (background apps, memory availability, thermal throttling, etc.), **the app may not operate smoothly or may close unexpectedly even if system requirements are met**.  
-> - If you experience stuttering or frame drops, adjust `MOD TEXTURE QUALITY` and `SMALL OBJECT DRAW DISTANCE` in the **OPTIONS** menu to lower settings.
+> - If you experience stuttering or frame drops, adjust `MOD TEXTURE QUALITY`, `SMALL OBJECT DRAW DISTANCE`, and `STREET LIGHTS` in the **OPTIONS** menu to lower settings.
 
 ---
 
@@ -70,78 +70,96 @@ Using a file manager app on your phone (such as Files) or via USB connection to 
 
 ---
 
-## 4. Options & Settings (OPTIONS)
+## 4. Options & Settings (`OPTIONS`)
 
-In **"OPTIONS"** on the main menu, you can configure paths as well as performance and visual options (tap **"SAVE & BACK"** to save changes):
+In **"OPTIONS"** on the main menu, you can configure MOD paths, display orientation, physics model, performance, and controller bindings (tap **"SAVE & BACK"** to save changes):
 
-- **MOD Path Settings**:
-  - `CAR / TRACK / REPLAY PATH`: Change paths for cars, tracks, and replays
+- **Display Orientation & Physics Model**:
+  - `SCREEN ORIENTATION`: Manually switch between `LANDSCAPE` and `PORTRAIT` *(in Portrait Options, `CONTROL HAND` also lets you switch between `RIGHT HAND` and `LEFT HAND`)*
+  - `ACCEL MODEL (ONLINE: ALWAYS REAL)`: Toggle between `REAL` (torque/gearing-based realistic acceleration) and `ARCADE` (exhilarating accessible acceleration + automatic **Arcade Course Assist** that detects road boundaries and walls in offline runs to gently cushion off-track spinouts and wall impacts)
+- **MOD Folder Settings**:
+  - `CAR MOD FOLDER PATH` / `TRACK MOD FOLDER PATH` / `REPLAY SETTINGS`: Browse (`BROWSE FOLDER`) or select preset paths (`Preset: AppData`)
   - `RE-SCAN MODS`: Refresh and reload MOD lists after adding or removing files
+  *(※When tapping `SAVE & BACK`, unnecessary MOD rescans are skipped if Car/Track paths were not changed)*
 - **Replay Settings**:
   - `ENABLE REPLAY RECORDING`: Toggle automatic driving log recording ON / OFF
   - `OTHER CARS (ONLINE)`: Set recording frequency of other players during online sessions
 - **Graphics & Performance (For Smoother Gameplay)**:
   - `SMALL OBJECT DRAW DISTANCE`: Adjust rendering distance of small props (poles, signs, fences)
-  - `MOD TEXTURE QUALITY`: Switch texture resolution and quality
-  - `STREET LIGHTS`: Number of active real-time street lights (set to OFF for better performance)
-- **Handling, Controls & System Settings**:
-  - `DRIFT BALANCE`: 10-level drift handling balance (`1`: Understeer / outside trace – `5`: `STD` default – `10`: Oversteer / quick snap, shared across landscape and portrait)
-  - `VIBRATION`: Toggle haptic feedback on collisions and curb strikes ON / OFF (routes to gamepad rumble when a controller is connected)
-  - `CONTROLLER`: Enable/disable gamepad support (Xbox / XInput layout), customize button bindings, or `RESET DEFAULTS`
-  *(※When tapping `SAVE & BACK`, unnecessary MOD rescans are skipped if Car/Track paths were not changed)*
+  - `MOD TEXTURE QUALITY`: Switch texture resolution and quality (applies from next load)
+  - `STREET LIGHTS`: Cycle the number of active real-time street lights (`OFF` for better performance, applies from next track load)
+- **Drift Handling & System Settings**:
+  - `DRIFT BALANCE`: 10-level drift line balance (`1 (UNDER++)` – `5 (STD)` default – `10 (MAX OVER)`, shared across landscape and portrait)
+  - `DRIFT ANGLE`: 10-level counter-assist target drift angle (`1 (SHALLOW 28°)` – `5 (MID 48°)` – `8 (STD 67°)` default – `10 (MAX ENTRY 84°)`, supports deep angles and backwards entries)
+  - `VIBRATION`: Toggle haptic feedback on collisions, landings, and curb strikes `ON` / `OFF` (routes to gamepad rumble when a controller is connected)
+  - `CONTROLLER`: Open controller settings (Xbox / XInput layout), customize button bindings, or `RESET DEFAULTS`
 
 ---
 
-## 5. Car Selection, Skins & Driving Tuning
+## 5. Car Selection, Liveries, Tyres & `CAR SETUP`
 
 1. Tap **"CAR SELECT"** on the main menu to choose your vehicle, then tap **"SELECT CAR"** to confirm.
-2. **Skin & Tyre Selection**: Switch liveries, colors, and tyre compounds using the left/right arrow buttons.
-3. **TUNING (Physics & Handling Adjustments)**:  
-   Fine-tune your vehicle's physics to match your driving style:
-   - **ACCEL MODEL**: Toggle between **"REAL"** (closely reflects original MOD characteristics) and **"ARCADE"** (exhilarating and accessible handling)
-   - **POWER**: Scale acceleration and engine output (30% to 400%)
-   - **AIR DRAG**: Adjust aerodynamic drag affecting top speed and acceleration (25% to 200%)
-   - **LATERAL GRIP**: Tune tyre side-grip and drift slide characteristics (50% to 150%)
-   - **BRAKE CURVE**: Adjust pedal curve and braking sensitivity
-   - **Presets**: Reset instantly with **"RESET TO DEFAULT"** (standard real values) or **"RESET TO ARCADE"** (easy handling)  
-   *(※Online multiplayer automatically enforces REAL baseline settings for fair competition)*
+2. **Livery & Tyre Selection**: Switch liveries (`LIVERY: < >`) and tyre compounds (`TYRE: < >`) using the left/right arrow buttons.
+3. **`CAR SETUP` (4-Wheel AC-Compatible Setup & Global Tuning)**:  
+   Accessible from both the **CAR SELECT** screen and the **ONLINE** lobby screen. Each car supports 3 auto-saved preset slots (`PRESET 1` – `3`), a 4-wheel independent / left-right linked toggle (`L=R SYNC`), `COPY LEFT -> RIGHT`, `RESET TAB`, and `RESET ALL DEFAULT`:
+   - **`TYRES & ALIGN`**: Adjust 4-wheel (`LF`/`RF`/`LR`/`RR`) `TYRE PRESSURE (PSI)`, `CAMBER ANGLE (DEG)`, `TOE ANGLE (+OUT / -IN)`, and `MAX STEER ANGLE (KNUCKLE LOCK)` (higher angles 55°–65° support deep drift & 90° backwards entries).
+   - **`SUSPENSION`**: Adjust 4-wheel `WHEEL SPRING RATE (N/mm)`, `RIDE HEIGHT OFFSET (mm)`, `ANTI-ROLL BAR FRONT`, and `ANTI-ROLL BAR REAR`.
+   - **`DAMPERS`**: Adjust 4-wheel `DAMPER BUMP / COMPRESSION (Ns/m)` and `DAMPER REBOUND / EXTENSION (Ns/m)`.
+   - **`DRIVETRAIN`**: Adjust `LSD POWER LOCK (ACCEL)`, `LSD COAST LOCK (DECEL)`, `LSD PRELOAD TORQUE`, `BRAKE BIAS (FRONT / REAR)`, and `FINAL GEAR RATIO` (with per-gear theoretical top speed preview at the rev limiter).
+   - **`TUNING`** *(Global driving settings applied to all cars)*:
+     - **POWER**: Scale acceleration and engine output (30% to 400%)
+     - **AIR DRAG**: Adjust aerodynamic drag affecting top speed (25% to 200%)
+     - **LATERAL GRIP**: Tune tyre side-grip and drift slide characteristics (50% to 150%)
+     - **BRAKE CURVE**: Adjust pedal response exponent (`1.0` linear – `3.0` progressive, default `1.8`)
+     - **DRIFT BALANCE** / **DRIFT ANGLE**: Quick access to the 10-level `DRIFT BALANCE` (`STD (5)`) and `DRIFT ANGLE` (`STD (8)`) settings  
+   *(※In Online multiplayer, `ACCEL MODEL` is fixed to `REAL`, `POWER` to `70%`, `AIR DRAG` to `100%`, and `LATERAL GRIP` to `100%` for fair competition; `CAR SETUP` parameters other than power and `BRAKE CURVE` remain active.)*
 
 ---
 
-## 6. Track & Layout Selection
+## 6. Track & Layout Selection (`TRACK SELECT`)
+
 1. Tap **"TRACK SELECT"** on the main menu.
 2. Choose a track from your installed MOD collection, then tap **"SELECT TRACK"** to confirm.
 3. If a track contains multiple layouts (drift layout, reverse, short circuit, etc.), switch them using the **"[LAYOUT]"** arrows.
-4. **Environment Settings**: Configure **TIME OF DAY** and wrong-way driving prevention (**WRONG WAY**) on this screen.
+4. **Environment Settings**: Configure **WRONG WAY** prevention (active on tracks with `ai/fast_lane.ai`) and **TIME OF DAY** on this screen.
 
 ---
 
 ## 7. Driving Controls & Universal Operations
 
-These controls apply to both Single Player and Online Multiplayer. The UI automatically switches between **Landscape** and **Portrait** modes based on your device orientation, and also supports **Gamepad / Controller** input.
+These controls apply to both Single Player and Online Multiplayer. The UI automatically switches between **Landscape** and **Portrait** modes based on your device orientation (or your `SCREEN ORIENTATION` setting), and also supports **Gamepad / Controller** input.
 
 ### ① Landscape Touch Controls
 - **Steering Wheel**:  
   Swipe the steering wheel on the left side of the screen (up to 900° rotation with smooth counter-steer assist).
-- **Multi-Slider Pedal (Throttle, Brake, Handbrake)**:
-  - **Slide Up (GAS ▲)**: Throttle (Acceleration)
-  - **Swipe Left (◀ BRAKE)**: Foot Brake (Deceleration / Stop)
-  - **Swipe Right (DRIFT ▶)**: Handbrake (E-brake / Drift initiation)
-  - **Slide Down (▼ REVERSE)**: Reverse gear
+- **Multi-Slider Pedal (Throttle, Brake, Handbrake, Reverse)**:
+  - **Slide Up (`GAS ▲`)**: Throttle (Acceleration)
+  - **Swipe Left (`◀ BRAKE`)**: Foot Brake (Deceleration / Stop)
+  - **Swipe Right (`DRIFT ▶`)**: Analog Handbrake / Drift initiation (analog drift strength scales smoothly with swipe distance; swiping past halfway with throttle lifted at speed triggers a deep/backwards **Entry Throw**, and sliding back to center `GAS ▲` smoothly recovers grip)
+  - **Slide Down (`▼ REVERSE`)**: Reverse gear
 - **Transmission**:  
-  Toggle between **"AT (AUTO)"** and **"MT (MANUAL)"** (In MT, shift using **"◀ DOWN"** and **"UP ▶"**).
+  Toggle between **`AT (AUTO)`** and **`MT (MANUAL)`** (In MT, shift using **`◀ DOWN`** and **`UP ▶`**; AT automatically handles drift upshift/downshift by horsepower and grip kickdown).
 - **Lights & Horn**:
-  - **LIGHTS**: Turn headlights and taillights ON / OFF
-  - **< TURN / TURN >**: Left / Right turn indicators
-  - **HAZARD**: Hazard warning flashers
-  - **HORN**: Press and hold the dedicated HORN button to sound the horn
-- **Camera View & HUD Helpers**:
-  - **VIEW**: Switch between Chase Cam, Driver Cockpit View (NeckFX-style dynamic head movement), and Free Orbit Camera
-  - **FPS**: Toggle the real-time FPS overlay ON / OFF
-  - **RESET**: Reposition your car back onto the track
-  - **MENU**: Pause driving session and display exit dialog
+  - **`LIGHTS`**: Turn headlights and taillights ON / OFF
+  - **`HIGH`**: High beams / pop-up headlights (on supported MODs)
+  - **`EXTRA`**: Extra vehicle animation toggle (on supported MODs)
+  - **`< TURN` / `TURN >`**: Left / Right turn indicators
+  - **`HAZARD`**: Hazard warning flashers
+  - **`HORN`**: Press and hold to sound the horn
+- **Camera View, Cockpit Adjuster & HUD Helpers**:
+  - **`VIEW`**: Switch between **Chase** (rear follow + pinch zoom), **Cockpit Neck On** (NeckFX-style dynamic head movement), and **Cockpit Neck Off** (chassis-locked cockpit). While in Cockpit view, a seat-position adjuster appears in the top-left (saved per car).
+  - **`MAP`** / **`MIRROR`**: Toggle minimap and rear-view mirror overlays
+  - **`FPS`**: Toggle the real-time FPS overlay ON / OFF
+  - **`RESET`**: Reposition your car back onto the track
+  - **`MENU`**: Pause driving session and display exit dialog
+- **Offline `NPC` & `TANDEM` Assist (Landscape)**:
+  - **`NPC`**: On offline tracks with an AI racing line (`ai/fast_lane.ai`), tap `NPC` to cycle `0 → 1 → 2 → 3 → 0` AI drift cars (same car model with alternate skins). Switch AI behavior between **`SIDE`** (side-by-side chase formation) and **`LEAD`** (lead car running ahead).
+  - **`TANDEM`**: Available in Landscape when running with NPCs or in Online sessions. Tap to cycle `OFF → TNDM 1 → TNDM 2 → TNDM 3 → OFF` (`●` indicates a locked-on lead car):
+    - **`TNDM 1`**: Gentle longitudinal distance spacing assist
+    - **`TNDM 2`**: Semi-auto tandem (steering line assist + strong pull/brake + bumper-close collision shield; throttle remains manual)
+    - **`TNDM 3`**: Full-auto drift tandem (automatic throttle/launch, drift angle sync, and bumper-close follow; manual input overrides anytime)
 - **HUD Layout Customization**:
-  - Tap **MOVE UI** to enter edit mode and freely drag HUD buttons (including `MAP` and `MIRROR`) to your preferred positions. Tap **DONE** to save, or **RESET UI** to restore defaults.
+  - Tap **`MOVE UI`** to enter edit mode and freely drag HUD buttons (including `MAP`, `MIRROR`, `TANDEM`, etc.) to your preferred positions. Tap **`DONE [SAVE]`** to save, or **`RESET UI`** to restore defaults.
 
 ### ② Portrait Touch Controls
 Rotating your device vertically activates the Portrait UI with a dedicated virtual pad designed for one-handed play:
@@ -149,21 +167,25 @@ Rotating your device vertically activates the Portrait UI with a dedicated virtu
   - **Left / Right Slide**: Steering
   - **Up / Down Slide**: Throttle / Brake & Reverse
 - **Drive Mode Toggle**:
-  - **GYMKHANA**: Flick sideways or upward sharply while steering to initiate and hold a drift
-  - **DRIFT**: Automatically engages drift based on steering angle
-  - **GRIP**: Pure grip driving without drift assist
+  - **`GYMKHANA`**: Flick sideways or upward sharply while steering to initiate and hold a drift (tap center to exit back to grip)
+  - **`DRIFT`**: Automatically engages drift based on steering angle and holds through center slides
+  - **`GRIP`**: Pure grip driving without drift assist
+- **Portrait HUD Tools**:
+  - Supports **`MAP`**, **`MIRROR`**, **`NPC`** (`SIDE` / `LEAD`), **`VIEW`**, **`FPS`**, **`RESET`**, **`HAZARD`**, **`LIGHTS`**, **`HORN`**, **`AT`/`MT`**, and **`MENU`**.
 - **Pad Position & Size Customization**:
-  - Tap **MOVE PAD** to drag the pad and buttons, or drag the bottom-right corner of the pad to resize it. Tap **LOCK PAD [SAVE]** to save, or **RESET PAD** to restore defaults.
+  - Tap **`MOVE PAD [POS]`** to drag the pad and buttons, or drag the bottom-right corner of the pad to resize it. Tap **`LOCK PAD [SAVE]`** to save, or **`RESET PAD`** to restore defaults.
 
 ### ③ Gamepad / Controller Controls
 Supports Bluetooth / USB controllers (Xbox / XInput layout) for driving, menus, replay, and drone camera controls:
-- **Default Bindings (Customizable in `OPTIONS` → `CONTROLLER`)**:
+- **Default Driving Bindings (Customizable in `OPTIONS` → `CONTROLLER`)**:
   - **Left Stick**: Steering
   - **RT / LT**: Throttle / Brake & Reverse
   - **B**: Drift (Handbrake)
   - **RB / LB**: Shift Up / Shift Down
   - **Y / View / Menu**: Change View / Reset Car / Pause Menu
-- **Menu Navigation**:
+- **Gamepad Drift Hold & 2-Stage Auto Exit**:
+  - Releasing **`B`** keeps drift mode active while sliding or counter-steering without unintended direction flips. Driving straight (`< 10°` slip angle) or holding neutral steering on throttle smoothly exits back to grip. Pulling **`B`** off-throttle above ~24 km/h initiates a backwards **Entry Throw**.
+- **Menu & Replay Navigation**:
   - **D-Pad / Left Stick**: Move cursor
   - **A / B**: Confirm / Cancel (Back)
   - **X / Y**: Jump between sections or lists, **LB / RB**: Cycle left/right options
@@ -173,39 +195,46 @@ Supports Bluetooth / USB controllers (Xbox / XInput layout) for driving, menus, 
 
 ## 8. Single Player (Free Drive)
 - Select your car and track from the main menu, then tap **"START"** at the top to enter the track immediately.
-- Practice drifting, test grip lines, or learn tracks freely in solo mode.
+- Practice solo drifting, test `CAR SETUP` tweaks, or spawn **`NPC`** cars (and enable **`TANDEM`** in Landscape) for tandem practice.
 
 ---
 
-## 9. Online Multiplayer
+## 9. Online Multiplayer (`ONLINE`)
 Connect to unofficial Assetto Corsa servers (**acServer / AssettoServer**) and drive with other players.
 
 1. **Preparation**: Install the exact car and track MODs specified by the server with identical folder names.
-2. Tap **"ONLINE"** in the menu, enter the server IP and HTTP port, and tap **"GET INFO"**.
-3. Choose an available slot/skin and tap **"JOIN"** to connect.
+2. Tap **"ONLINE"** in the menu, enter the server IP and HTTP port (usually `8081`), and tap **"GET INFO"** (or pick a bookmarked server from **`SERVER LIST`** / save with **`SAVE SERVER`**).
+3. Select an available car, slot/skin, and tyre, optionally adjust **`CAR SETUP`** or toggle **`[X] RECORD REPLAY`**, and tap **"JOIN"** to connect.
 
 > **🔗 One-Tap Join via Deep Link URLs**  
 > Simply tapping an Assetto Corsa server join link (e.g. `acmanager://...` or `https://acstuff.ru/s/...`) shared in Discord or websites will launch POCKET CORSA and fill in the server details automatically.
 
-4. **Online Features**:
-   - **CHAT**: Send and receive text messages (supports `/` server commands)
-   - **VIEW**: Spectate other players in real-time
-   - **TIMES**: Live leaderboard and lap timing
+4. **Online In-Session HUD**:
+   - **`CHAT`**: Send and receive text messages (supports `/` server commands)
+   - **`< VIEW` / `VIEW >`**: Spectate other players in real-time
+   - **`TIMES`**: Live leaderboard
+   - **`LAP`**: Toggle lap timing overlay (on tracks with timing lines)
+   - **`PIT`**: Return to pit
+   - **`DRONE`**: Launch the Drone Camera (Free / Follow / Cinema)
+   - **`HIDE UI`**: Hide all HUD controls for clean screenshots or video recording (tap the top or bottom edge of the screen to reveal **`SHOW UI`**)
 
 > **⚠️ Notice**  
 > When joining an online server, please always strictly respect and follow the rules established by each server.
 
 ---
 
-## 10. Replay System
-Record, review, and preserve your driving sessions.
+## 10. Replay System (`REPLAY THEATER`)
+Record, review, share, and preserve your driving sessions.
 
-- **Playback**:  
-  Watch replays right after a run or access saved replays anytime from the **"REPLAY"** menu.
-- **Dynamic Camera Angles**:  
-  Inspect your drift angles and lines from onboard views, dramatic **Trackside TV Cameras**, or **Free Orbit Cam**.
+- **Playback, Share & Management**:  
+  Watch replays right after a run or access saved `.pcr` replays anytime from **`REPLAY`**. Tap **`PLAY REPLAY`** to watch, **`SHARE`** to send via the OS share sheet, or **`DELETE`** to remove a replay. Shared `.pcr` replay links can also be imported directly (`IMPORT REPLAY?`).
+- **Camera Angles**:  
+  Inspect your lines from **Chase** (with Free Orbit swipe & `Reset View`), **Cockpit Neck On / Off** (with seat adjuster), dramatic **Trackside TV Cameras (`TV CAM`)**, or the **Drone Camera (`DRONE`)**:
+  - **`MODE: FREE`**: Drag the left half of the screen (virtual stick) to fly, drag the right half to look around, use **`UP` / `DOWN`** for altitude, **`SPEED: SLOW / MID / FAST`**, and **`RESET`**.
+  - **`MODE: FOLLOW`**: Tracks the target vehicle with adjustable orbit, distance, and height.
+  - **`MODE: CINEMA`**: Automated motorsport-style camera cuts (static pan, telephoto, fly-by, heli orbit, front chase, side-by-side, low rear wheel) with **`NEXT SHOT`**.
 - **Playback Controls**:  
-  Adjust playback speed (slow motion / fast forward) and scrub through the timeline.
+  Adjust playback speed (`SPEED`) and scrub through the timeline seek bar (also supports gamepad controls).
 
 ---
 
@@ -221,8 +250,243 @@ Record, review, and preserve your driving sessions.
 
 ---
 
-### Credits
+## 12. Terms, Credits & Third-Party Licenses (`CREDITS / LICENSE`)
+
+### Credits & Links
 - **Planning & Development**: [ファイヴ](https://github.com/Five-GT)
 - **Technical Assistance**: [Noel “Excël” Minamino](https://github.com/NoelMinamino)
+- **GitHub**: https://github.com/Five-GT/PocketCorsa
+- **X**: `@f_i_v_e`
+- **YouTube**: https://www.youtube.com/@ファイヴ_5
 
 Copyright 2026 ファイヴ
+
+### Terms
+- This application is provided free of charge for personal, non-commercial, and simulation research purposes. It is closed-source; reverse engineering, commercial use, and unauthorized redistribution are prohibited.
+- This is an independent project and is not affiliated with, endorsed by, or associated with Kunos Simulazioni or Assetto Corsa.
+- This application does not include any third-party vehicle, track, or audio data. All rights and responsibilities for any MOD data loaded by the user belong to the respective user and rights holders.
+- Open-source third-party software licenses used in this application are listed below (also available in-app via **CREDITS / LICENSE** → **LICENSES**).
+
+### Third-Party Software Notices and Information
+This application incorporates the following third-party software components:
+
+1. **Firebase Unity SDK / External Dependency Manager for Unity** — Copyright (c) Google LLC — **Apache License, Version 2.0**
+2. **DirectXTex** — Copyright (c) Microsoft Corporation — **MIT License**
+
+<details>
+<summary>View Full Third-Party License Texts (Apache License 2.0 / MIT License)</summary>
+
+```text
+THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
+
+This application incorporates the following third-party software components:
+
+================================================================================
+1. Firebase Unity SDK / External Dependency Manager for Unity
+================================================================================
+Copyright (c) Google LLC
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated into the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Work; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Work, in at least one of the
+          following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own notices
+          within Derivative Works that You distribute, alongside or
+          as an addendum to the NOTICE file from the Work, provided
+          that such additional notices cannot be construed as modifying
+          the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have with
+      Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including but not limited to any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions granted under this
+      License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law or agreed to in writing, shall
+      any Contributor be liable to You for damages, including any direct,
+      indirect, special, incidental, or consequential damages of any
+      character arising as of the Work or out of the use or inability to
+      use the Work (including but not limited to damages for loss of
+      goodwill, work stoppage, computer failure or malfunction, or any and
+      all other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to support,
+      and/or accept liability, indemnity, or other obligations consistent
+      with this License. However, in accepting such obligations, You may
+      act only on Your own behalf and on Your own responsibility, and not
+      on behalf of any other Contributor, and only if You accept to indemnify,
+      defend, and hold each Contributor harmless from any liability
+      incurred by, or claims arising against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+
+================================================================================
+2. DirectXTex
+================================================================================
+Copyright (c) Microsoft Corporation.
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+</details>
