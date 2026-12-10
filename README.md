@@ -23,7 +23,8 @@ This is a user guide for running Assetto Corsa MODs natively on Android mobile d
 
 You can download the latest APK package directly from the GitHub [Releases](https://github.com/Five-GT/PocketCorsa/releases) page or via the link below:
 
-- 📥 **[Download PocketCorsa_v0.3.41.apk](https://github.com/Five-GT/PocketCorsa/releases/download/v0.3.41/PocketCorsa_v0.3.41.apk)** (Version 0.3.41 / ~30MB)
+- 📥 **[Download PocketCorsa_v0.3.41.apk](https://github.com/Five-GT/PocketCorsa/releases/download/v0.3.41/PocketCorsa_v0.3.41.apk)** (Version 0.3.41 / ~30MB)  
+  *(Note: Since this APK is installed outside Google Play, allow **"Install unknown apps"** for your browser or file manager if prompted by Android during installation.)*
 
 ---
 
@@ -49,8 +50,8 @@ Since Assetto Corsa MODs are high-fidelity assets originally created for PC, a c
 
 ### Step 1: Grant Storage Permission
 1. When you launch the app for the first time, Android's permission dialog/settings screen will automatically appear.
-2. Follow the on-screen prompt and allow **"All files access"** (Manage External Storage).  
-   *(※This permission is strictly required to scan and load MOD files from your device storage)*
+2. Follow the on-screen prompt and allow **"All files access"** (Manage External Storage on Android 11+, or standard Storage permission on Android 10).  
+   *(Note: This permission is strictly required to scan and load MOD files from your device storage.)*
 
 ### Step 2: Create Folders & Place MODs
 Using a file manager app on your phone (such as Files) or via USB connection to a PC, create three folders in any preferred location (e.g., inside the `Download` folder):
@@ -79,8 +80,8 @@ In **"OPTIONS"** on the main menu, you can configure MOD paths, display orientat
   - `ACCEL MODEL (ONLINE: ALWAYS REAL)`: Toggle between `REAL` (torque/gearing-based realistic acceleration) and `ARCADE` (exhilarating accessible acceleration + automatic **Arcade Course Assist** that detects road boundaries and walls in offline runs to gently cushion off-track spinouts and wall impacts)
 - **MOD Folder Settings**:
   - `CAR MOD FOLDER PATH` / `TRACK MOD FOLDER PATH` / `REPLAY SETTINGS`: Browse (`BROWSE FOLDER`) or select preset paths (`Preset: AppData`)
-  - `RE-SCAN MODS`: Refresh and reload MOD lists after adding or removing files
-  *(※When tapping `SAVE & BACK`, unnecessary MOD rescans are skipped if Car/Track paths were not changed)*
+  - `RE-SCAN MODS`: Refresh and reload MOD lists after adding or removing files  
+  *(Note: When tapping `SAVE & BACK`, unnecessary MOD rescans are skipped if Car/Track paths were not changed.)*
 - **Replay Settings**:
   - `ENABLE REPLAY RECORDING`: Toggle automatic driving log recording ON / OFF
   - `OTHER CARS (ONLINE)`: Set recording frequency of other players during online sessions
@@ -112,7 +113,7 @@ In **"OPTIONS"** on the main menu, you can configure MOD paths, display orientat
      - **LATERAL GRIP**: Tune tyre side-grip and drift slide characteristics (50% to 150%)
      - **BRAKE CURVE**: Adjust pedal response exponent (`1.0` linear – `3.0` progressive, default `1.8`)
      - **DRIFT BALANCE** / **DRIFT ANGLE**: Quick access to the 10-level `DRIFT BALANCE` (`STD (5)`) and `DRIFT ANGLE` (`STD (8)`) settings  
-   *(※In Online multiplayer, `ACCEL MODEL` is fixed to `REAL`, `POWER` to `70%`, `AIR DRAG` to `100%`, and `LATERAL GRIP` to `100%` for fair competition; `CAR SETUP` parameters other than power and `BRAKE CURVE` remain active.)*
+   *(Note: In Online multiplayer, `ACCEL MODEL` is fixed to `REAL`, `POWER` to `70%`, `AIR DRAG` to `100%`, and `LATERAL GRIP` to `100%` for fair competition. All other `CAR SETUP` parameters—tyres, alignment, suspension, dampers, drivetrain—as well as `BRAKE CURVE`, `DRIFT BALANCE`, and `DRIFT ANGLE` remain active.)*
 
 ---
 
@@ -189,7 +190,7 @@ Supports Bluetooth / USB controllers (Xbox / XInput layout) for driving, menus, 
   - **D-Pad / Left Stick**: Move cursor
   - **A / B**: Confirm / Cancel (Back)
   - **X / Y**: Jump between sections or lists, **LB / RB**: Cycle left/right options
-- *※ On-screen touch driving controls are automatically hidden while driving with a controller.*
+- *(Note: On-screen touch driving controls are automatically hidden while driving with a controller.)*
 
 ---
 
@@ -219,7 +220,7 @@ Connect to unofficial Assetto Corsa servers (**acServer / AssettoServer**) and d
    - **`HIDE UI`**: Hide all HUD controls for clean screenshots or video recording (tap the top or bottom edge of the screen to reveal **`SHOW UI`**)
 
 > **⚠️ Notice**  
-> When joining an online server, please always strictly respect and follow the rules established by each server.
+> When joining an online server, please always strictly respect and follow the rules established by each server (including whether physics or steering assists such as `TANDEM` (`TNDM 2` / `TNDM 3`) are permitted).
 
 ---
 
@@ -240,13 +241,13 @@ Record, review, share, and preserve your driving sessions.
 
 ## 11. Notice & Disclaimer
 
-- ※ This application does not contain any copyrighted car models, track meshes, textures, sounds, or commercial game data.
-- ※ This application dynamically loads and runs user-provided MOD files located on device storage.
-- ※ CSP-encrypted or protected MODs cannot be displayed or loaded properly. There are no plans to support them in the future.
-- ※ This application is a completely original, standalone project built from scratch using Unity (with zero code derived from Assetto Corsa or any other applications). Therefore, vehicle physics and behavior naturally differ from official Assetto Corsa.
-- ※ This is an unofficial, non-profit community project created by individuals and is not affiliated with, endorsed by, or associated with Kunos Simulazioni, Digital Bros, or 505 Games.
-- ※ All MODs are created for Assetto Corsa by third-party creators. The authors of this app and individual MOD creators have no affiliation with each other. Please do not contact MOD authors regarding this application.
-- ※ The developers and contributors assume no liability or responsibility for any damages, losses, or troubles arising from the use (or inability to use) of this application. Use at your own risk.
+- This application does not contain any copyrighted car models, track meshes, textures, sounds, or commercial game data.
+- This application dynamically loads and runs user-provided MOD files located on device storage.
+- CSP-encrypted or protected MODs cannot be displayed or loaded properly. There are no plans to support them in the future.
+- This application is a completely original, standalone project built from scratch using Unity (with zero code derived from Assetto Corsa or any other applications). Therefore, vehicle physics and behavior naturally differ from official Assetto Corsa.
+- This is an unofficial, non-profit community project created by individuals and is not affiliated with, endorsed by, or associated with Kunos Simulazioni, Digital Bros, or 505 Games.
+- All MODs are created for Assetto Corsa by third-party creators. The authors of this app and individual MOD creators have no affiliation with each other. Please do not contact MOD authors regarding this application.
+- The developers and contributors assume no liability or responsibility for any damages, losses, or troubles arising from the use (or inability to use) of this application. Use at your own risk.
 
 ---
 
@@ -261,10 +262,10 @@ Record, review, share, and preserve your driving sessions.
 
 Copyright 2026 ファイヴ
 
-### Terms
+### Terms & Telemetry
 - This application is provided free of charge for personal, non-commercial, and simulation research purposes. It is closed-source; reverse engineering, commercial use, and unauthorized redistribution are prohibited.
-- This is an independent project and is not affiliated with, endorsed by, or associated with Kunos Simulazioni or Assetto Corsa.
-- This application does not include any third-party vehicle, track, or audio data. All rights and responsibilities for any MOD data loaded by the user belong to the respective user and rights holders.
+- All rights and responsibilities for any MOD data loaded by the user belong to the respective user and rights holders (see Section 11 for full disclaimers).
+- This application uses **Firebase Analytics** and **Firebase Crashlytics** to collect anonymous usage events, device/OS hardware diagnostics, and crash reports solely for stability and app improvement. No personal information or user MOD files are collected or uploaded.
 - Open-source third-party software licenses used in this application are listed below (also available in-app via **CREDITS / LICENSE** → **LICENSES**).
 
 ### Third-Party Software Notices and Information
