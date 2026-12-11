@@ -23,7 +23,7 @@ Assetto Corsa（アセットコルサ）のMODをスマホ（Android）で走ら
 
 最新版のAPKパッケージは、GitHubの [Releases](https://github.com/Five-GT/PocketCorsa/releases) ページ、または以下のリンクから直接ダウンロードできます。
 
-- 📥 **[PocketCorsa_v0.3.47.apk をダウンロード](https://github.com/Five-GT/PocketCorsa/releases/download/v0.3.47/PocketCorsa_v0.3.47.apk)** (Version 0.3.47 / 約30MB)  
+- 📥 **[PocketCorsa_v0.3.48.apk をダウンロード](https://github.com/Five-GT/PocketCorsa/releases/download/v0.3.48/PocketCorsa_v0.3.48.apk)** (Version 0.3.48 / 約30MB)  
   *(※Google Play外からの直接インストールとなるため、インストール時にAndroidから確認が出た場合は、ブラウザやファイル管理アプリの **「不明なアプリのインストール」** を許可してください)*
 
 ---
