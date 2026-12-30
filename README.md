@@ -23,7 +23,7 @@ This is a user guide for running Assetto Corsa MODs natively on Android mobile d
 
 You can download the latest APK package directly from the GitHub [Releases](https://github.com/Five-GT/PocketCorsa/releases) page or via the link below:
 
-- 📥 **[Download PocketCorsa_v0.3.48.apk](https://github.com/Five-GT/PocketCorsa/releases/download/v0.3.48/PocketCorsa_v0.3.48.apk)** (Version 0.3.48 / ~30MB)  
+- 📥 **[Download PocketCorsa_v0.4.0.apk](https://github.com/Five-GT/PocketCorsa/releases/download/v0.4.0/PocketCorsa_v0.4.0.apk)** (Version 0.4.0 / ~31MB)  
   *(Note: Since this APK is installed outside Google Play, allow **"Install unknown apps"** for your browser or file manager if prompted by Android during installation.)*
 
 ---
