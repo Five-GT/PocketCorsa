@@ -77,7 +77,7 @@ In **"OPTIONS"** on the main menu, you can configure MOD paths, display orientat
 
 - **Display Orientation & Physics Model**:
   - `SCREEN ORIENTATION`: Manually switch between `LANDSCAPE` and `PORTRAIT` *(in Portrait Options, `CONTROL HAND` also lets you switch between `RIGHT HAND` and `LEFT HAND`)*
-  - `ACCEL MODEL (ONLINE: ALWAYS REAL)`: Toggle between `REAL` (torque/gearing-based realistic acceleration) and `ARCADE` (exhilarating accessible acceleration + automatic **Arcade Course Assist** that detects road boundaries and walls in offline runs to gently cushion off-track spinouts and wall impacts)
+  - `ACCEL MODEL (ONLINE: ALWAYS REAL)`: Toggle between `REAL` (torque/gearing-based realistic acceleration) and `ARCADE` (exhilarating accessible acceleration with drift mini-turbo boost, drift speed carry, faster drift transitions, and forgiving wall-slide recovery)
 - **MOD Folder Settings**:
   - `CAR MOD FOLDER PATH` / `TRACK MOD FOLDER PATH` / `REPLAY SETTINGS`: Browse (`BROWSE FOLDER`) or select preset paths (`Preset: AppData`)
   - `RE-SCAN MODS`: Refresh and reload MOD lists after adding or removing files  
@@ -100,6 +100,10 @@ In **"OPTIONS"** on the main menu, you can configure MOD paths, display orientat
 ## 5. Car Selection, Liveries, Tyres & `CAR SETUP`
 
 1. Tap **"CAR SELECT"** on the main menu to choose your vehicle, then tap **"SELECT CAR"** to confirm.
+   - **Built-in Original Cars** *(ready to drive with no external MODs)*:
+     - **`POCKET CORSA GT`** (`380 bhp / 1,150 kg / RWD / 6-Speed`)
+     - **`POCKET CORSA RS`** (`120 bhp / 930 kg / FR / 5-Speed Close-Ratio`)
+     - **`POCKET CORSA EX`** (`800 bhp / 1,240 kg / FR GT3 / 6-Speed Sequential`)
 2. **Livery & Tyre Selection**: Switch liveries (`LIVERY: < >`) and tyre compounds (`TYRE: < >`) using the left/right arrow buttons.
 3. **`CAR SETUP` (4-Wheel AC-Compatible Setup & Global Tuning)**:  
    Accessible from both the **CAR SELECT** screen and the **ONLINE** lobby screen. Each car supports 3 auto-saved preset slots (`PRESET 1` – `3`), a 4-wheel independent / left-right linked toggle (`L=R SYNC`), `COPY LEFT -> RIGHT`, `RESET TAB`, and `RESET ALL DEFAULT`:
@@ -120,7 +124,13 @@ In **"OPTIONS"** on the main menu, you can configure MOD paths, display orientat
 ## 6. Track & Layout Selection (`TRACK SELECT`)
 
 1. Tap **"TRACK SELECT"** on the main menu.
-2. Choose a track from your installed MOD collection, then tap **"SELECT TRACK"** to confirm.
+2. Choose a built-in track or a track from your installed MOD collection, then tap **"SELECT TRACK"** to confirm.
+   - **Built-in Original Tracks**:
+     - **`POCKET CITY`**: 600m multi-zone drift playground (4-Corner Banked Oval, open Curb Gymkhana, Cyclone Bowl, Spiral Tower Jump, Vertical Loop, Skidpad, and streetlights)
+     - **`POCKET INTERNATIONAL CIRCUIT`**: 8.1km high-speed international circuit with long straight, uphill S-curves, chicane, and banked corner
+     - **`P-Han`**: 815m technical drift circuit inspired by Meihan C-Course
+     - **`POCKETOUGE`**: 1.4km mountain pass drift loop with overpass/underpass, tunnel, and canyon bridge
+     - **`POCKKO CIRCUIT`**: 1,053m flat technical drift & grip circuit with 12 flowing corners
 3. If a track contains multiple layouts (drift layout, reverse, short circuit, etc.), switch them using the **"[LAYOUT]"** arrows.
 4. **Environment Settings**: Configure **WRONG WAY** prevention (active on tracks with `ai/fast_lane.ai`) and **TIME OF DAY** on this screen.
 
@@ -139,7 +149,7 @@ These controls apply to both Single Player and Online Multiplayer. The UI automa
   - **Swipe Right (`DRIFT ▶`)**: Analog Handbrake / Drift initiation (analog drift strength scales smoothly with swipe distance; swiping past halfway with throttle lifted at speed triggers a deep/backwards **Entry Throw**, and sliding back to center `GAS ▲` smoothly recovers grip)
   - **Slide Down (`▼ REVERSE`)**: Reverse gear
 - **Transmission**:  
-  Toggle between **`AT (AUTO)`** and **`MT (MANUAL)`** (In MT, shift using **`◀ DOWN`** and **`UP ▶`**; AT automatically handles drift upshift/downshift by horsepower and grip kickdown).
+  Toggle between **`AT (AUTO)`** and **`MT (MANUAL)`** (selection is automatically saved; in MT, shift using **`◀ DOWN`** and **`UP ▶`**, while AT automatically handles drift upshift/downshift by horsepower and grip kickdown).
 - **Lights & Horn**:
   - **`LIGHTS`**: Turn headlights and taillights ON / OFF
   - **`HIGH`**: High beams / pop-up headlights (on supported MODs)
@@ -194,9 +204,16 @@ Supports Bluetooth / USB controllers (Xbox / XInput layout) for driving, menus, 
 
 ---
 
-## 8. Single Player (Free Drive)
-- Select your car and track from the main menu, then tap **"START"** at the top to enter the track immediately.
-- Practice solo drifting, test `CAR SETUP` tweaks, or spawn **`NPC`** cars (and enable **`TANDEM`** in Landscape) for tandem practice.
+## 8. Single Player (`START`), `RACE MODE` & `LAP RECORDS`
+- **Free Drive (`START`)**:
+  - Select your car and track from the main menu, then tap **"START"** at the top to enter the track immediately.
+  - Practice solo drifting, test `CAR SETUP` tweaks, or spawn **`NPC`** cars (and enable **`TANDEM`** in Landscape) for tandem practice.
+- **Offline Race (`RACE MODE`)**:
+  - Tap **"RACE MODE"** on the main menu to race against grip AI opponents on built-in circuit tracks (`POCKET INTERNATIONAL CIRCUIT`, `P-Han`, `POCKETOUGE`, `POCKKO CIRCUIT`) or external circuit MODs with a closed `ai/fast_lane.ai`.
+  - Configure **`LAPS`** (`1`–`20`), **`NPC CARS`** (`1`–`5`, total up to 6 cars with player starting last on grid), and **`AI LEVEL`** (`EASY` / `NORMAL` / `HARD`), then tap **`START RACE`**.
+  - Features countdown start, launch traction control, slipstream tow, live `POS` / `LAP` HUD, and post-race results (`RETRY` / `BACK TO MENU`).
+- **Lap Records (`LAP RECORDS`)**:
+  - Personal best lap times are saved automatically per track, layout, and physics mode (`REAL` / `ARCADE`). Tap **"LAP RECORDS"** on the main menu to browse rankings by vehicle or delete entries.
 
 ---
 
@@ -205,7 +222,8 @@ Connect to unofficial Assetto Corsa servers (**acServer / AssettoServer**) and d
 
 1. **Preparation**: Install the exact car and track MODs specified by the server with identical folder names.
 2. Tap **"ONLINE"** in the menu, enter the server IP and HTTP port (usually `8081`), and tap **"GET INFO"** (or pick a bookmarked server from **`SERVER LIST`** / save with **`SAVE SERVER`**).
-3. Select an available car, slot/skin, and tyre, optionally adjust **`CAR SETUP`** or toggle **`[X] RECORD REPLAY`**, and tap **"JOIN"** to connect.
+3. Select an available car, slot/skin, and tyre, optionally adjust **`CAR SETUP`**, **`ONLINE PERFORMANCE`** lightweight settings, or toggle **`[X] RECORD REPLAY`**, and tap **"JOIN"** to connect.
+   - **`ONLINE PERFORMANCE` (Online-only)**: Adjust **`ONLINE TEX`** (`OFF` / `512` / `256` / `128` / `64`) and **`MAX CARS`** (`0 (OFF)` / `2` / `4` / `6` / `8` / `12`) before joining to reduce memory usage and stabilize framerate on busy servers. When enabled, remote cars automatically prioritize `_lod` models and shared audio banks without affecting offline play, replays, or your own car.
 
 > **🔗 One-Tap Join via Deep Link URLs**  
 > Simply tapping an Assetto Corsa server join link (e.g. `acmanager://...` or `https://acstuff.ru/s/...`) shared in Discord or websites will launch POCKET CORSA and fill in the server details automatically.
